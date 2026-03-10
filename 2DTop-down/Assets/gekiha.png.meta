@@ -173,7 +173,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      gekiha_0: 4704089568661377366
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
